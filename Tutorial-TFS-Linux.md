@@ -10,7 +10,7 @@ Este tutorial é um guia passo a passo para configurar seu primeiro servidor The
 - Configure um IP fixo para sua VM.
 - Defina regras de firewall para permitir tráfego nas portas necessárias.
 
-[Link para a Etapa 1](URL_DA_ETAPA_1)
+[Link para a Etapa 1](https://github.com/felipepips/tutorials/wiki/Preparando-VM)
 
 ### 2. Configurando o NGINX e PHP
 
