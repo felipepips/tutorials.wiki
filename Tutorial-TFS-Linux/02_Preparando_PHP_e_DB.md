@@ -1,4 +1,4 @@
-## 2. Configurando o Mysql, NGINX e PHP
+## 02_Preparando_PHP_e_DB
 
 Nesta etapa, você configurará o servidor web NGINX e o PHP-FPM para processar páginas PHP no seu servidor. Além disso, você fará ajustes no NGINX para servir páginas da web.
 

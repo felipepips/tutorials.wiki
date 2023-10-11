@@ -1,4 +1,4 @@
-## 01. Criando uma VM Ubuntu na Google Cloud
+## 01_Preparando_VM
 Nesse tutorial foi utilizado GCP (Google Cloud Platforme), mas, você pode utilizar qualquer outro serviço de hospedagem.
 
 1. Acesse o Console da GCP: [https://console.cloud.google.com/](https://console.cloud.google.com/).
