@@ -1,4 +1,5 @@
-## Criando uma VM Ubuntu na Google Cloud
+## 01. Criando uma VM Ubuntu na Google Cloud
+Nesse tutorial foi utilizado GCP (Google Cloud Platforme), mas, você pode utilizar qualquer outro serviço de hospedagem.
 
 1. Acesse o Console da GCP: [https://console.cloud.google.com/](https://console.cloud.google.com/).
    - GCP = Google Cloud Platform
@@ -78,4 +79,14 @@
     - Clique em "Save profile" e dê um nome à sua sessão.
     - Clique em "Login" para se conectar à sua VM via SSH usando o Bitvise SSH Client.
 
-14. Pronto! Lembre-se de não estourar o orçamento dado pela GCP (se utilizar 100usd/mês como recomendado acima, você pode usar por 3 meses, mas, ao final desses 3 meses, faça backup dos seus arquivos e exclua a VM para evitar cobranças inesperadas)
+14. **Atualizando o sistema operacional**:
+    ```bash
+    sudo apt update && sudo apt upgrade -y
+    ```
+    depois de atualizar, reinicie a máquina:
+    ```bash
+    sudo reboot
+    ```
+
+
+15. Pronto! Lembre-se de não estourar o orçamento dado pela GCP (se utilizar 100usd/mês como recomendado acima, você pode usar por 3 meses, mas, ao final desses 3 meses, faça backup dos seus arquivos e exclua a VM para evitar cobranças inesperadas)

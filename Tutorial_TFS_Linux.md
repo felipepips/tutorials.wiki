@@ -1,24 +1,20 @@
 # Tutorial: Configurando Seu Primeiro Servidor TFS no Linux
 
-Este tutorial é um guia passo a passo para configurar seu primeiro servidor The Forgotten Server (TFS) em um ambiente Linux. Abaixo estão as etapas que você seguirá neste tutorial:
+Este tutorial é um guia passo a passo para configurar seu primeiro servidor The Forgotten Server (TFS) em um ambiente Linux.
+Abaixo estão as etapas que você seguirá neste tutorial:
 
 ## Etapas
 
-### 1. Configurando uma Máquina Virtual (VM) no Google Cloud
-
+### [01_Preparando_VM](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)
 - Aprenda como criar uma Máquina Virtual (VM) Ubuntu na Google Cloud.
 - Configure um IP fixo para sua VM.
 - Defina regras de firewall para permitir tráfego nas portas necessárias.
 
-[Link para a Etapa 1](https://github.com/felipepips/tutorials/wiki/Preparando-VM)
-
-### 2. Configurando o NGINX e PHP
-
-- Instale e configure o servidor web NGINX.
-- Configure o PHP-FPM para processar páginas PHP.
-- Faça ajustes no NGINX para servir páginas da web.
-
-[Link para a Etapa 2](URL_DA_ETAPA_2)
+### [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)
+- Instalação e Configuração do NGINX
+- Configuração do PHP-FPM
+- Ajustes no NGINX
+- Configuração dos Serviços MariaDB, MySql e PhpMyAdmin (Que será usado para o banco de dados do server)
 
 ### 3. Configurando o Site (MyAAC)
 
