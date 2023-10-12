@@ -8,7 +8,8 @@ Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela
 - Criando sua Máquina Virtual (VM / Virtual Machine)
 - Configurando IP Fixo e regras de Firewall (portas de acesso)
 - Criando chaves SSH e configurando acesso remoto usando Bitvise SSH Client.
-[Acesse](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)
+
+**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)**
 
 
 ## Parte 2: Preparando o Ambiente PHP e Banco de Dados (MySql)
@@ -18,27 +19,31 @@ Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela
   - PHP
   - MariaDB
   - phpMyAdmin
-[Acesse](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)
+
+**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)**
 
 
 ### Parte 2a: Informações Adicionais sobre DB
 - Aumentar o tamanho máximo de upload no phpMyAdmin;
 - Trocar a senha do MySql;
 - Reinstalar MariaDB;
-[Acesse](https://github.com/felipepips/tutorials/wiki/02a_DB_Extra)
+
+**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/02a_DB_Extra)**
 
 
-### Parte 3: Instalando MyAac
+## Parte 3: Instalando MyAac
 - Baixe os arquivos necessários do repositório oficial MyAac.
 - Faça as configurações necessárias para o seu site, como a conexão com o banco de dados.
-[Acesse](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)
+
+**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)**
 
 
-### Parte 4: Instalando TFS
+## Parte 4: Instalando TFS
 - Instale as bibliotecas necessárias para compilar o TFS.
 - Clone o repositório do TFS no GitHub.
 - Compile o TFS com as configurações desejadas.
 - Inicie o servidor TFS e teste sua configuração.
-[Acesse](https://github.com/felipepips/tutorials/wiki/04_Preparando_TFS)
+
+**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/04_Preparando_TFS)**
 
 **Vamos começar? Acesse: [01_Preparando_VM](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)**
