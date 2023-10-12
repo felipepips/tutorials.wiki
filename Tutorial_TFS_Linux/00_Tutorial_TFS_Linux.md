@@ -1,19 +1,22 @@
 # Tutorial: Configurando Seu Primeiro Servidor TFS no Linux
-
 Este tutorial é um guia passo a passo para configurar seu primeiro servidor The Forgotten Server (TFS) em um ambiente Linux.
-Abaixo estão as etapas que você seguirá neste tutorial:
 
-## Etapas
+Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela oferece 300 dólares em créditos para usar em até 3 meses, mas você pode utilizar qualquer outro serviço de hospedagem que ofereça VM's Linux/Ubuntu. Caso você esteja utilizando outra plataforma, apenas algumas coisas serão diferentes (basicamente o local de alguma configuração pode mudar, mas tudo que deve ser feito na GCP deve ser feito em qualquer outra plataforma).
+
+## Etapas:
 
 ### [01_Preparando_VM](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)
-- Crie uma máquina virtual (VM = Virtual Machine = Máquina Virtual)
-- Configure um IP fixo para sua VM.
-- Defina regras de firewall para permitir tráfego nas portas necessárias.
-- Crie chaves SSH e acesse remotamente.
+- Criando sua Máquina Virtual (VM / Virtual Machine)
+- Configurando IP Fixo e regras de Firewall (portas de acesso)
+- Criando chaves SSH e configurando acesso remoto usando Bitvise SSH Client.
 
 ### [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)
-- Instale e configure NGINX + PHP-FPM
-- Instale e configure MariaDB + phpMyAdmin para gerenciar seu banco de dados.
+- Preparando sua VM para receber seu banco de dados e também seu site.
+- Instalação e Configuração dos seguintes serviços: 
+  - Nginx
+  - PHP
+  - MariaDB
+  - phpMyAdmin
 
 ### [03_Preparando_Web_MyAac](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)
 - Baixe os arquivos necessários do repositório oficial MyAac.
