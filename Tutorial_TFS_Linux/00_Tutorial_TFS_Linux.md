@@ -9,7 +9,7 @@ Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela
 - Configurando IP Fixo e regras de Firewall (portas de acesso)
 - Criando chaves SSH e configurando acesso remoto usando Bitvise SSH Client.
 
-**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)**
+**[Parte 1](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)**
 
 
 ## Parte 2: Preparando o Ambiente PHP e Banco de Dados (MySql)
@@ -20,7 +20,7 @@ Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela
   - MariaDB
   - phpMyAdmin
 
-**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)**
+**[Parte 2](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)**
 
 
 ### Parte 2a: Informações Adicionais sobre DB
@@ -28,14 +28,14 @@ Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela
 - Trocar a senha do MySql;
 - Reinstalar MariaDB;
 
-**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/02a_DB_Extra)**
+**[Parte 2a](https://github.com/felipepips/tutorials/wiki/02a_DB_Extra)**
 
 
 ## Parte 3: Instalando MyAac
 - Baixe os arquivos necessários do repositório oficial MyAac.
 - Faça as configurações necessárias para o seu site, como a conexão com o banco de dados.
 
-**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)**
+**[Parte 3](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)**
 
 
 ## Parte 4: Instalando TFS
@@ -44,6 +44,6 @@ Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela
 - Compile o TFS com as configurações desejadas.
 - Inicie o servidor TFS e teste sua configuração.
 
-**[Acesse Aqui](https://github.com/felipepips/tutorials/wiki/04_Preparando_TFS)**
+**[Parte 4](https://github.com/felipepips/tutorials/wiki/04_Preparando_TFS)**
 
 **Vamos começar? Acesse: [01_Preparando_VM](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)**
