@@ -1,4 +1,6 @@
 ## Parte 1: Preparando a Máquina Virtual (VM / Virtual Machine)
+Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela oferece 300 dólares em créditos para usar em até 3 meses, mas você pode utilizar qualquer outro serviço de hospedagem que ofereça VM's Linux/Ubuntu. Caso você esteja utilizando outra plataforma, apenas algumas coisas serão diferentes (basicamente o local de alguma configuração pode mudar, mas tudo que deve ser feito na GCP deve ser feito em qualquer outra plataforma).
+
 
 ### Acesse o Console da GCP
 - Acesse [https://console.cloud.google.com/](https://console.cloud.google.com/).
@@ -43,16 +45,14 @@
     - Destinos: Todas as instâncias na rede.
     - Intervalos IPv4 de origem: 0.0.0.0/0
     - Portas e protocolos especificados:
-        - TCP: 7171,7172,2344
-        - UDP: 7171,7172,2344
+        - TCP: 7171,7172,2344,80,8080,443,22
+        - UDP: 7171,7172,2344,80,8080,443,22
 - Clique em "Criar".
 - Repita o processo para criar as regras de saída.
 
 - Observações:
     - Obs1: as portas acima são as portas padrões (que eu costumo usar, mas, caso você entenda o que está fazendo, pode utilizar outras..)
     - Obs2: caso seu provedor não permita criar regras TCP+UDP no mesmo registro, você terá que repetir o processo, uma vez para cada protocolo.
-    - Obs3: no caso da GCP, na hora de criar a VM, já liberamos o tráfego HTTP/HTTPS, mas, caso esteja usando outra plataforma, e não tenha essa opção, também é necessário liberar as portas 80 e 8080
-    - Obs4: por padrão a porta 22 também já vem aberta (para conexão SSH, mas, se no seu caso não estiver, abra.)
     
 ### Acessando a VM
 - No painel de console da GCP (menu na esquerda), selecione **"Compute Engine" > "VM instances"**.
@@ -154,5 +154,3 @@ Agora você pode clicar em "New terminal console" para abrir um novo terminal da
 Observação sobre terminais linux: para colar alguma informação/comando no terminal, basta clicar com o botão direito do mouse (não use Ctrl+C, pois isso serve como um comando de "cancelar" em Linux.)
 
 **Próxima Etapa: [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)**
-
-Voltar: [Tutorial_TFS_Linux](https://github.com/felipepips/tutorials/wiki/00_Tutorial_TFS_Linux)

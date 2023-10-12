@@ -17,7 +17,7 @@ Caso esteja, por exemplo, migrando seu servidor de uma VM para a outra, ou, se p
 ### Trocar a Senha do MySQL
 Se você precisar trocar a senha de algum usuário do MySQL, siga estas etapas:
 
-Substitua `NOVA_SENHA` pela senha desejada e substitua `SEU_USUARIO` pelo usuário que deseja alterar a senha.
+Substitua `SUA_SENHA_MYSQL` pela senha desejada e substitua `SEU_USUARIO_MYSQL` pelo usuário que deseja alterar a senha.
 - Acesse o MySQL como root:
    ```shell
    sudo mysql -u root
@@ -28,11 +28,11 @@ Substitua `NOVA_SENHA` pela senha desejada e substitua `SEU_USUARIO` pelo usuár
    ```
 - Atualize a senha:
    ```sql
-   UPDATE mysql.user SET plugin = 'mysql_native_password', Password = PASSWORD('NOVA_SENHA') WHERE User = 'SEU_USUARIO';
+   UPDATE mysql.user SET plugin = 'mysql_native_password', Password = PASSWORD('SUA_SENHA_MYSQL') WHERE User = 'SEU_USUARIO_MYSQL';
    ```
 - Atualize as permissões:
    ```sql
-   grant all privileges on *.* to 'SEU_USUARIO'@'localhost';
+   grant all privileges on *.* to 'SEU_USUARIO_MYSQL'@'localhost';
    flush privileges;
    ```
 - Saia do MySQL:
@@ -76,6 +76,4 @@ Se necessário (e possível) faça backups dos seus arquivos do banco de dados.
 Você precisará repetir os passos de `Acessando e Configurando o MariaDB`
 
 
-**Próxima Etapa: [03_Preparando_Web_MyAac](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)**
-
-Voltar: [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)
+**Próxima Etapa: [03_Preparando_TFS](https://github.com/felipepips/tutorials/wiki/03_Preparando_TFS)**

@@ -221,9 +221,7 @@ http://SEUIPouDOMINIO:2344/
 
 ## *Pronto! Mais uma etapa concluída. Seu banco de dados já está preparado para seu novo servidor TFS.*
 
-**Próxima Etapa: [03_Preparando_Web_MyAac](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)**
-
-Voltar: [01_Preparando_VM](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)
+**Próxima Etapa: [04_Preparando_Web_MyAAC](https://github.com/felipepips/tutorials/wiki/04_Preparando_Web_MyAAC)**
 
 Caso você precise:
 - Aumentar o tamanho máximo de upload no phpMyAdmin;

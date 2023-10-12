@@ -1,8 +1,6 @@
 # Tutorial: Configurando Seu Primeiro Servidor TFS em Linux
 Este tutorial é um guia passo a passo para configurar seu primeiro servidor The Forgotten Server (TFS) em um ambiente Linux.
 
-Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela oferece 300 dólares em créditos para usar em até 3 meses, mas você pode utilizar qualquer outro serviço de hospedagem que ofereça VM's Linux/Ubuntu. Caso você esteja utilizando outra plataforma, apenas algumas coisas serão diferentes (basicamente o local de alguma configuração pode mudar, mas tudo que deve ser feito na GCP deve ser feito em qualquer outra plataforma).
-
 
 ## Parte 1: Preparando a Máquina Virtual (VM / Virtual Machine)
 - Criando sua Máquina Virtual (VM / Virtual Machine)
@@ -31,19 +29,23 @@ Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela
 **[>> Acesse aqui a Parte 2a](https://github.com/felipepips/tutorials/wiki/02a_DB_Extra)**
 
 
-## Parte 3: Instalando MyAac
-- Baixe os arquivos necessários do repositório oficial MyAac.
-- Faça as configurações necessárias para o seu site, como a conexão com o banco de dados.
-
-**[>> Acesse aqui a Parte 3](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)**
-
-
-## Parte 4: Instalando TFS
+## Parte 3: Preparando o The Forgotten Server (TFS)
 - Instale as bibliotecas necessárias para compilar o TFS.
 - Clone o repositório do TFS no GitHub.
 - Compile o TFS com as configurações desejadas.
 - Inicie o servidor TFS e teste sua configuração.
 
-**[>> Acesse aqui a Parte 4](https://github.com/felipepips/tutorials/wiki/04_Preparando_TFS)**
+**[>> Acesse aqui a Parte 3](https://github.com/felipepips/tutorials/wiki/03_Preparando_TFS)**
 
-**Vamos começar? Acesse: [01_Preparando_VM](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)**
+
+## Parte 4: Instalando Website com MyAAC
+- Baixe os arquivos necessários do repositório oficial MyAAC.
+- Faça as configurações necessárias para o seu site, como a conexão com o banco de dados.
+
+**[>> Acesse aqui a Parte 4](https://github.com/felipepips/tutorials/wiki/04_Preparando_Web_MyAAC)**
+
+## Parte 5 - Conectando-se ao servidor com OTCv8
+- Baixe os arquivos necessários do repositório oficial MyAAC.
+- Faça as configurações necessárias para o seu site, como a conexão com o banco de dados.
+
+**[>> Acesse aqui a Parte 5](https://github.com/felipepips/tutorials/wiki/05_Conectando_OTCv8)**
