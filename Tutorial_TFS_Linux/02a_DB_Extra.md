@@ -76,6 +76,5 @@ Se necessário (e possível) faça backups dos seus arquivos do banco de dados.
 Você precisará repetir os passos de `Acessando e Configurando o MariaDB`
 
 
-### [03_Preparando_Web_MyAac](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)
-## Próxima Etapa: [03_Preparando_Web_MyAac](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)
+**Próxima Etapa: [03_Preparando_Web_MyAac](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)**
 Voltar: [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)

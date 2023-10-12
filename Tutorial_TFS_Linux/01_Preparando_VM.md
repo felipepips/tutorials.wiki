@@ -153,5 +153,5 @@ Agora você pode clicar em "New terminal console" para abrir um novo terminal da
 
 Observação sobre terminais linux: para colar alguma informação/comando no terminal, basta clicar com o botão direito do mouse (não use Ctrl+C, pois isso serve como um comando de "cancelar" em Linux.)
 
-## Próxima Etapa: [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)
+**Próxima Etapa: [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)**
 Voltar: [Tutorial_TFS_Linux](https://github.com/felipepips/tutorials/wiki/00_Tutorial_TFS_Linux)
