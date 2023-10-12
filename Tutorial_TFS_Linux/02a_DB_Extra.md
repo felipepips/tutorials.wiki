@@ -1,4 +1,4 @@
-## Informações Adicionais sobre DB
+## Parte 2a: Informações Adicionais sobre DB
 
 ### Aumentar tamanho máximo de upload no phpMyAdmin
 Caso esteja, por exemplo, migrando seu servidor de uma VM para a outra, ou, se por qualquer outro motivo, você precise importar arquivos maiores de 2MB para seu banco de dados, realize os seguintes procedimentos:

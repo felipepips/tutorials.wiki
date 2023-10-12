@@ -1,11 +1,11 @@
 ## Parte 1: Preparando a Máquina Virtual (VM / Virtual Machine)
 
-### Acesse o Console da GCP:
+### Acesse o Console da GCP
 - Vá para [https://console.cloud.google.com/](https://console.cloud.google.com/).
 - Na página inicial já deve aparecer um botão "Comece a usar gratuitamente", clique ali e faça login, caso ainda não tenha feito.
 - Você terá que cadastrar um cartão de crédito válido e demais dados pessoais para poder utilizar o bônus da Google.
 
-### Criando a VM:
+### Criando a VM
 - No painel de console da GCP (menu na esquerda), selecione **"Compute Engine" > "VM instances"**
 - Clique no botão **"CRIAR INSTÂNCIA"** para criar uma nova VM.
 - Configure a VM:
@@ -24,7 +24,7 @@
 
 - Clique em **"Criar"**. Isso pode levar alguns minutos.
 
-### Configurar um IP Fixo:
+### Configurar um IP Fixo
 - No painel do Console da GCP, selecione **"Rede VPC" > "Endereços IP"**.
 - Clique em **"Reservar Endereço IP Estático Externo"** e configure:
     - Nome: escolha um nome. Exemplo: meu-ip-fixo-1
@@ -79,7 +79,7 @@ sudo reboot
 
 ## Configurando Chaves SSH para acesso remoto.
 
-### Gerar Chaves SSH:
+### Gerar Chaves SSH
 - Abra novamente um terminal SSH na página principal do GCP.
 - Observe em seu terminal, que deve estar aparecendo algo como:
     - nome_de_usuario@nome_da_sua_vm
@@ -94,7 +94,7 @@ sudo reboot
     - Você pode deixar em branco (principalmente se estiver trabalhando sozinho neste projeto), mas, para uma maior segurança, o recomendado é informar alguma.
     - Repita a senha.
 
-### Salvando suas chaves:
+### Salvando suas chaves
 - Quando geramos chaves SSH, sempre são geradas um par de chaves, uma pública e uma privada.
     - A pública seria a "fechadura" desse par, e a privada seria a "chave".
     - Nesse caso, a fechadura é pública, pois qualquer um pode ter acesso a ela, mas não conseguirá destrancá-la sem a chave (privada).
@@ -115,7 +115,7 @@ sudo reboot
     ```
     - Salve-a.
 
-### Configurando Acesso Remoto:
+### Configurando Acesso Remoto
 - Apenas para GCP:
     - No painel de console da GCP (menu na esquerda), acesse: **"Compute Engine" > "Metadados"**.
     - Clique em "Chaves SSH"
