@@ -60,7 +60,7 @@
 - Vai abrir um console/terminal para a sua VM direto no navegador.
      - Clique em "Authorize" quando solicitado.
 
-Pronto! Você já está acessando a sua VM Linux.
+## *Pronto! Sua máquina virtual já está no ar.*
 
 Para comemorar, vamos realizar nossos primeiros comandos em linux.
 
@@ -154,4 +154,5 @@ Agora você pode clicar em "New terminal console" para abrir um novo terminal da
 Observação sobre terminais linux: para colar alguma informação/comando no terminal, basta clicar com o botão direito do mouse (não use Ctrl+C, pois isso serve como um comando de "cancelar" em Linux.)
 
 **Próxima Etapa: [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)**
+
 Voltar: [Tutorial_TFS_Linux](https://github.com/felipepips/tutorials/wiki/00_Tutorial_TFS_Linux)
