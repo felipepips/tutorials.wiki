@@ -30,22 +30,23 @@ Este tutorial é um guia passo a passo para configurar seu primeiro servidor The
 
 
 ## Parte 3: Preparando o The Forgotten Server (TFS)
-- Instale as bibliotecas necessárias para compilar o TFS.
-- Clone o repositório do TFS no GitHub.
-- Compile o TFS com as configurações desejadas.
-- Inicie o servidor TFS e teste sua configuração.
+- Baixando a base TFS
+- Instalando as bibliotecas necessárias para compilar o TFS.
+- Criando um banco de dados
+- Configurando e executando o servidor.
 
 **[>> Acesse aqui a Parte 3](https://github.com/felipepips/tutorials/wiki/03_Preparando_TFS)**
 
 
 ## Parte 4: Instalando Website com MyAAC
-- Baixe os arquivos necessários do repositório oficial MyAAC.
-- Faça as configurações necessárias para o seu site, como a conexão com o banco de dados.
+- Baixando os arquivos necessários.
+- Instalando e configurando o Website.
 
 **[>> Acesse aqui a Parte 4](https://github.com/felipepips/tutorials/wiki/04_Preparando_Web_MyAAC)**
 
 ## Parte 5 - Conectando-se ao servidor com OTCv8
-- Baixe os arquivos necessários do repositório oficial MyAAC.
-- Faça as configurações necessárias para o seu site, como a conexão com o banco de dados.
+- Baixando o Client
+- Baixando Dat/Spr
+- Conectando ao servidor.
 
 **[>> Acesse aqui a Parte 5](https://github.com/felipepips/tutorials/wiki/05_Conectando_OTCv8)**

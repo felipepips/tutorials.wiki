@@ -25,3 +25,5 @@
 - Coloque seu domínio ou IP
 - Selecione a versão `1098`
 - Clique em "Login"
+
+## *Parabéns! Você já tem um Open Tibia Server totalmente funcional e on-line!*
