@@ -219,7 +219,7 @@ Agora, você já pode verificar se o phpMyAdmin está funcionando corretamente a
 http://SEUIPouDOMINIO:2344/
 ```
 
-Pronto! Mais uma etapa concluída. Seu banco de dados já está preparado para seu novo servidor TFS.
+## *Pronto! Mais uma etapa concluída. Seu banco de dados já está preparado para seu novo servidor TFS.*
 
 Se você for utilizar uma base TFS limpa, ignore os próximos passos.
 
@@ -236,10 +236,12 @@ Caso esteja, por exemplo, migrando seu servidor de uma VM para a outra, ou, se p
 - Aperte Esc ou Ctrl+C
 - Digite `:wq` e Enter
 
+## Próxima Etapa: [03_Preparando_Web_MyAac](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)
+Voltar: [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)
 
 
-## Informações Adicionais
 
+### Informações Adicionais
 ### Trocar a Senha do MySQL
 Se você precisar trocar a senha de algum usuário do MySQL, siga estas etapas:
 
@@ -300,3 +302,6 @@ Lembre-se de tomar cuidado ao executar essas operações, pois elas afetam a con
 Se necessário (e possível) faça backups dos seus arquivos do banco de dados.
 
 Você precisará repetir os passos de `Acessando e Configurando o MariaDB`
+
+
+### [03_Preparando_Web_MyAac](https://github.com/felipepips/tutorials/wiki/03_Preparando_Web_MyAac)
