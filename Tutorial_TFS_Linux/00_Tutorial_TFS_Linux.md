@@ -28,3 +28,5 @@ Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela
 - Clone o repositório do TFS no GitHub.
 - Compile o TFS com as configurações desejadas.
 - Inicie o servidor TFS e teste sua configuração.
+
+## Vamos começar? Acesse: [01_Preparando_VM](https://github.com/felipepips/tutorials/wiki/01_Preparando_VM)
