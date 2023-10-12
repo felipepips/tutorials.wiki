@@ -151,7 +151,7 @@ sudo reboot
 
 Agora você pode clicar em "New terminal console" para abrir um novo terminal da sua VM Linux, ou também, pode clicar em "New SFTP window" para navegar 'visualmente' pelos arquivos da sua VM.
 
-Observação sobre terminais linux: para colar alguma informação/comando no terminal, basta clicar com o botão direito do mouse (não use Ctrl+C, pois isso serve como um comando de "cancelar" no linux.)
+Observação sobre terminais linux: para colar alguma informação/comando no terminal, basta clicar com o botão direito do mouse (não use Ctrl+C, pois isso serve como um comando de "cancelar" em Linux.)
 
 ## Próxima Etapa: [02_Preparando_PHP_e_DB](https://github.com/felipepips/tutorials/wiki/02_Preparando_PHP_e_DB)
 Voltar: [Tutorial_TFS_Linux](https://github.com/felipepips/tutorials/wiki/00_Tutorial_TFS_Linux)

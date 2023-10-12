@@ -1,4 +1,4 @@
-# Tutorial: Configurando Seu Primeiro Servidor TFS no Linux
+# Tutorial: Configurando Seu Primeiro Servidor TFS em Linux
 Este tutorial é um guia passo a passo para configurar seu primeiro servidor The Forgotten Server (TFS) em um ambiente Linux.
 
 Este tutorial foi feito usando como base a Google Cloud Platform (GCP), pois ela oferece 300 dólares em créditos para usar em até 3 meses, mas você pode utilizar qualquer outro serviço de hospedagem que ofereça VM's Linux/Ubuntu. Caso você esteja utilizando outra plataforma, apenas algumas coisas serão diferentes (basicamente o local de alguma configuração pode mudar, mas tudo que deve ser feito na GCP deve ser feito em qualquer outra plataforma).
