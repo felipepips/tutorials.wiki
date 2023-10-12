@@ -1,7 +1,7 @@
 ## Parte 1: Preparando a Máquina Virtual (VM / Virtual Machine)
 
 ### Acesse o Console da GCP
-- Vá para [https://console.cloud.google.com/](https://console.cloud.google.com/).
+- Acesse [https://console.cloud.google.com/](https://console.cloud.google.com/).
 - Na página inicial já deve aparecer um botão "Comece a usar gratuitamente", clique ali e faça login, caso ainda não tenha feito.
 - Você terá que cadastrar um cartão de crédito válido e demais dados pessoais para poder utilizar o bônus da Google.
 
